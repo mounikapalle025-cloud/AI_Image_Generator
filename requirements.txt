@@ -1,4 +1,4 @@
 streamlit
-hugggingface_hub>=0.34.0
+hugggingface_hub>=0.34.4
 python-dotenv>=1.1.0
 Pillow>=11.0.0
